@@ -5,8 +5,11 @@ An interactive dashboard analyzing global sales performance, revenue trends, and
 ---
 
 ## 🛠 Skills & Tools Used
-- **Power BI** – dashboard creation and visualization  
--  
+- **Power BI**
+-Power Query for data cleaning, type conversion, and transformations
+-Data modeling using fact and dimension tables
+-DAX measures for total sales,total profit, profit margin, time intelligence calculations  
+-Drill-through, slicers, and KPI visuals
 ---
 
 ## 📊 Project Overview
@@ -20,13 +23,13 @@ The main objectives are:
 ---
 
 ## 📂 Data
-- **Source:** Dataset provided by Moringa school  
+- **Source:** Dataset provided by an academic institution for educational purposes  
 - **Structure:** Includes columns like `Order Date`, `Region`, `Country`, `Product Category`, `Sales`, `Profit`, `Quantity`    
 
 ---
 
 ## 🔍 Dashboard Highlights
-- Total revenue by region and country    
+- Total revenue and profit by region    
 - Monthly and quarterly sales trends  
-- Profit margin analysis  
+- Profit margin analysis
 - Regional performance comparison
